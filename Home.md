@@ -21,8 +21,8 @@ https://hub.docker.com/editions/community/docker-ce-desktop-mac
 # DockerコンテナをBuildする
 下記コマンドを実行する
 
-`docker-compose run --build`
-`docker-compose up -d`
+`docker-compose run --build
+docker-compose up -d`
 
 # vueプロジェクトをブラウザで表示する
 frontendディレクトリに移動して下記コマンドを実装する
@@ -32,12 +32,12 @@ frontendディレクトリに移動して下記コマンドを実装する
 下記のように表示されれば成功
 表示されているURLにアクセス
 
- `DONE  Compiled successfully in 157ms`
+ `DONE  Compiled successfully in 157ms
 
 
-  `App running at:`
-  `- Local:   http://localhost:8080/ `
-  `- Network: http://192.168.2.101:8080/`
+  App running at:
+  - Local:   http://localhost:8080/ 
+  - Network: http://192.168.2.101:8080/`
 
 # Djangoをブラウザで表示
 
