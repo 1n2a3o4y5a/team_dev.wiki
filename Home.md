@@ -22,6 +22,7 @@ https://hub.docker.com/editions/community/docker-ce-desktop-mac
 下記コマンドを実行する
 
 `docker-compose run --build
+
 docker-compose up -d`
 
 # vueプロジェクトをブラウザで表示する
@@ -36,10 +37,13 @@ frontendディレクトリに移動して下記コマンドを実装する
 
 
   App running at:
+
   - Local:   http://localhost:8080/ 
+
   - Network: http://192.168.2.101:8080/`
 
 # Djangoをブラウザで表示
 
 バックエンドの方はコンテナを開始したらrunserverされるように設定されているので下記URLにアクセスして表示されれば成功
+
 `http://localhost:8000/ `
