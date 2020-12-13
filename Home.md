@@ -21,9 +21,9 @@ https://hub.docker.com/editions/community/docker-ce-desktop-mac
 # DockerコンテナをBuildする
 下記コマンドを実行する
 
-`docker-compose run --build
+`docker-compose run --build`
 
-docker-compose up -d`
+`docker-compose up -d`
 
 # vueプロジェクトをブラウザで表示する
 frontendディレクトリに移動して下記コマンドを実装する
